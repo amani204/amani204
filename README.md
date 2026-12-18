@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=800020&text=Amani%20Adjailia&fontColor=faf8f5&fontSize=50&fontAlignY=40&desc=AI%20Engineer%20•%20Full-Stack%20Developer&descAlignY=60&animation=twinkling"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=F5DDE6&text=Amani%20Adjailia&fontColor=faf8f5&fontSize=50&fontAlignY=40&desc=AI%20Engineer%20•%20Full-Stack%20Developer&descAlignY=60&animation=twinkling"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1200&color=800020&center=true&vCenter=true&width=700&lines=AI+Engineer;Full-Stack+Developer;React+•+Next.js+•+TypeScript;Python+•+Machine+Learning+•+RAG;Building+AI-Powered+Web+Applications"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1200&color=F5DDE6&center=true&vCenter=true&width=700&lines=AI+Engineer;Full-Stack+Developer;React+•+Next.js+•+TypeScript;Python+•+Machine+Learning+•+RAG;Building+AI-Powered+Web+Applications"/>
 </div>
 
 ---
@@ -73,6 +73,6 @@ I'm an **AI Engineer and Full-Stack Developer** passionate about building modern
 
 ### "Turning ideas into intelligent digital experiences."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=800020"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=F5DDE6"/>
 
 </div>
